@@ -1,4 +1,4 @@
-# Accepted-risk exceptions (empty schema at start)
+# Accepted-risk exceptions (empty schema at start).
 # - id: CVE-0000-0000
 #   expires: YYYY-MM-DD
 #   reason: ""
