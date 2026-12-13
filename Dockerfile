@@ -11,5 +11,6 @@ WORKDIR /app
 ENV ASPNETCORE_URLS=http://+:8080
 EXPOSE 8080
 COPY --from=build /app/publish .
+RUN apt-get update && apt-get upgrade -y && rm -rf /var/lib/apt/lists/*
 USER app
 ENTRYPOINT ["dotnet", "App.dll"]
