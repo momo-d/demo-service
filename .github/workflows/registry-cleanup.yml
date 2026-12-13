@@ -1,4 +1,3 @@
-# extra - registry-cleanup.yml from the repo (part of the demo, NOT one of the 5 listed final outputs)
 name: registry-cleanup
 on:
   schedule: [{ cron: "0 3 * * 0" }]
@@ -16,5 +15,5 @@ jobs:
         with:
           package-name: ${{ github.event.repository.name }}
           package-type: container
-          min-versions-to-keep: 10
+          min-versions-to-keep: 1
           delete-only-untagged-versions: true
